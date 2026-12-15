@@ -152,13 +152,6 @@ export default {
       tipo: 'Video',
       link: 'https://youtu.be/zKNlZRGFhPQ',
     },
-    {
-      tema: 'Mantenimiento preventivo de equipos',
-      referencia:
-        'Explainerstv. (2016). Cómo funciona el Mantenimiento preventivo [Video]. YouTube',
-      tipo: 'Video',
-      link: 'https://www.youtube.com/watch?v=zckd-GcguKU',
-    },
   ],
   glosario: [
     {
